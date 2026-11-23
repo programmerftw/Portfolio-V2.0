@@ -1,0 +1,43 @@
+{
+  "name": "ujjwal-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ujjwal Balaji's personal portfolio — full-stack development, AI, and things learned along the way.",
+  "scripts": {
+    "dev": "next dev --webpack --hostname 0.0.0.0",
+    "prebuild": "node scripts/sync-blog.mjs --allow-failure",
+    "build": "next build --webpack",
+    "start": "next start --hostname 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node scripts/check-story-line.mjs && node --test scripts/blog-feed.test.mjs",
+    "blog:sync": "node scripts/sync-blog.mjs",
+    "blog:import-local": "node scripts/import-local-blog.mjs"
+  },
+  "dependencies": {
+    "entities": "6.0.1",
+    "fast-xml-parser": "5.11.0",
+    "gray-matter": "4.0.3",
+    "hast-util-to-html": "9.0.5",
+    "lucide-react": "0.563.0",
+    "next": "16.2.7",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "parse5": "7.3.0",
+    "remark-parse": "11.0.0",
+    "remark-rehype": "11.1.2",
+    "unified": "11.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "25.1.0",
+    "@types/react": "19.2.16",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.2",
+    "eslint-config-next": "16.2.7",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

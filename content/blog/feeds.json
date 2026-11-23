@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "id": "hashnode-personal",
+      "name": "Hashnode",
+      "publication": "Ujjwal’s engineering blog",
+      "url": "https://ujjwal18.hashnode.dev/rss.xml"
+    },
+    {
+      "id": "hashnode-ai",
+      "name": "Hashnode",
+      "publication": "Chatter on AI",
+      "url": "https://chatteronai.hashnode.dev/rss.xml"
+    }
+  ]
+}
