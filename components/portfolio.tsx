@@ -142,7 +142,8 @@ export function Portfolio() {
             </ul>
             <div className="tally" id="a-tally" aria-hidden="true" />
             <p className="tally-note">
-              Five projects, plenty of lessons. Always room for the next idea.
+              A few highlights. Plenty more projects, experiments, and lessons
+              along the way.
               <Link href="/projects">See them all →</Link>
             </p>
           </section>
