@@ -45,19 +45,16 @@ export default function AboutPage() {
             />
             <div>
               <p>
-                I’m Ujjwal Balaji, a full-stack developer and AI/ML engineer
+                I’m Ujjwal Balaji, a Software Engineer focused on Applied AI and full-stack development
                 based in New Delhi, India.
               </p>
               <p>
-                I graduated from SRM University, in 2024 with a B.Tech
-                in Computer Science, specializing in AI & Data Science. I’m
-                happiest when I’m building something, learning something, or
-                helping someone else do the same.
+              I’m happiest when I’m building something, learning something, or helping someone else do the same. I enjoy turning ideas into practical solutions, exploring emerging technologies, and building intelligent applications that solve real-world problems.
               </p>
             </div>
           </div>
           <section className="about-section" id="experience">
-            <h2 className="section-title">The journey so far</h2>
+            <h2 className="section-title">The journey so far...</h2>
             <ul className="about-timeline">
               {experiences.map((experience) => (
                 <li key={experience.company}>
@@ -80,15 +77,6 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
-          </section>
-          <section className="about-section">
-            <h2 className="section-title">Better together</h2>
-            <p>
-              At SRM, I mentored a coding community of 250+ members at WeBytes,
-              organizing tech talks and workshops. I also helped lead SRM BUILDS
-              4.0, coordinating 150 on-ground hackers and bringing together 800+
-              registrations.
-            </p>
           </section>
           <section className="about-section">
             <h2 className="section-title">A few familiar tools</h2>

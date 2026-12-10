@@ -518,6 +518,67 @@ h2 {
   width: 100%;
   height: auto;
 }
+.keyboard-sticker {
+  width: var(--w, min(96.8px, 17.6%));
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: flex-start;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.keyboard-top-right {
+  --x: 0px;
+  --y: 0px;
+  left: auto;
+  right: 0;
+}
+.pile.live .keyboard-top-right {
+  left: 0;
+  right: auto;
+}
+.keyboard-bottom-left {
+  --x: 0px;
+  --y: 0px;
+  top: auto;
+  bottom: 0;
+}
+.pile.live .keyboard-bottom-left {
+  top: 0;
+  bottom: auto;
+}
+.keyboard-sticker .sticker-art {
+  width: 100%;
+  filter: drop-shadow(0 2px 1px rgb(0 0 0 / 0.12));
+}
+.keyboard-key-cap {
+  transition: transform 0.12s cubic-bezier(.2, .8, .2, 1);
+}
+.keyboard-key-face {
+  fill: var(--paper);
+  transition: fill 0.12s ease;
+}
+.keyboard-key-face.keyboard-accent {
+  fill: var(--paper-2);
+}
+.keyboard-key.pressed .keyboard-key-cap {
+  transform: translateY(3px);
+  transition-duration: 0.035s;
+}
+.keyboard-key.pressed .keyboard-key-face {
+  fill: var(--hover);
+}
+@media (prefers-reduced-motion: reduce) {
+  .keyboard-key.pressed .keyboard-key-cap {
+    transform: none;
+  }
+  .keyboard-sticker:hover {
+    --s: 1;
+  }
+}
 .crumb {
   position: absolute;
   z-index: 61;

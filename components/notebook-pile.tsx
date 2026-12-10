@@ -11,6 +11,7 @@ import {
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { notebook } from "@/lib/story/notebook";
 import { columnsNow, columnQueries, pileLayout } from "@/lib/story/pile-layout";
+import { KeyboardSticker } from "@/components/keyboard-sticker";
 
 const pct = (value: number) => `${(value * 100).toFixed(3)}%`;
 const pileCSS = columnQueries
@@ -78,12 +79,13 @@ export function NotebookPile() {
   useEffect(() => {
     const container = pile.current;
     if (!container) return;
-    const prints = Array.from(
-      container.querySelectorAll<HTMLElement>(".print"),
+    const pieces = Array.from(
+      container.querySelectorAll<HTMLElement>(".print, .keyboard-sticker"),
     );
-    const states = prints.map((element, index) => ({
+    const states = pieces.map((element, index) => ({
       element,
       index,
+      sticker: element.classList.contains("keyboard-sticker"),
       x: 0,
       y: 0,
       r: 0,
@@ -114,7 +116,17 @@ export function NotebookPile() {
       height = Math.ceil(positions.h * width + 24);
       container.style.height = `${height}px`;
       states.forEach((item, index) => {
-        const position = positions.items[index];
+        const small = Math.min(64, width * 0.09);
+        const big = Math.min(110, width * 0.2);
+        const topRight = item.element.dataset.corner === "top-right";
+        const position = item.sticker
+          ? {
+              x: (topRight ? width - small * 0.9 : -big * 0.25) / width,
+              y: (topRight ? -small * 0.9 : height - big * 0.55) / width,
+              pw: (big * (topRight ? 0.58 : 0.88)) / width,
+              r: topRight ? 34 : -14,
+            }
+          : positions.items[index];
         item.element.style.setProperty("--w", `${position.pw * width}px`);
         if (!keep || !item.moved) {
           item.x = position.x * width;
@@ -185,7 +197,7 @@ export function NotebookPile() {
           moved = true;
           dragging = true;
           item.moved = true;
-          item.element.style.zIndex = `${++topZ}`;
+          if (!item.sticker) item.element.style.zIndex = `${++topZ}`;
           item.element.classList.add("dragging");
         }
         velocity =
@@ -211,12 +223,15 @@ export function NotebookPile() {
           if (!frame) frame = requestAnimationFrame(update);
         }
       };
-      const click = () => {
+      const click = (event: MouseEvent) => {
         if (moved || cancelled) {
+          event.preventDefault();
+          event.stopPropagation();
           moved = false;
           cancelled = false;
           return;
         }
+        if (item.sticker) return;
         item.element.style.zIndex = `${++topZ}`;
         openedFrom.current = item.element;
         setCurrent(item.index);
@@ -320,6 +335,8 @@ export function NotebookPile() {
             />
           </button>
         ))}
+        <KeyboardSticker corner="top-right" />
+        <KeyboardSticker corner="bottom-left" />
       </div>
       <dialog
         ref={dialog}

@@ -55,7 +55,7 @@ npm run blog:import-local -- /path/to/articles
 
 Hashnode is the only imported platform. The homepage’s “My writing” button opens `/blog`; platform profile links remain available in the contact section.
 
-The line draws the portrait and follows scrolling through the page. Eyes follow the pointer and blink. Notebook pages can be dragged; clicking or pressing Enter opens a lightbox. The lightbox supports arrow keys, previous/next buttons, touch swipes, Escape, and returning focus to the print. The theme follows the system preference and remembers a manual choice. Reduced motion displays the complete line and skips animated transitions.
+The line draws the portrait and follows scrolling through the page. Eyes follow the pointer and blink. Notebook pages can be dragged; clicking or pressing Enter opens a lightbox. Mechanical keyboard stickers sit on the original bread stickers’ corners and can also be dragged. Click a key, or focus a keyboard and press Enter, Space, or a letter, to animate a key press and hear a locally generated mechanical switch sound. Audio starts only after an interaction and needs no downloads. The lightbox supports arrow keys, previous/next buttons, touch swipes, Escape, and returning focus to the print. The theme follows the system preference and remembers a manual choice. Reduced motion displays the complete line, skips animated transitions, and highlights keyboard presses without moving the keys.
 
 ## Personalize
 
