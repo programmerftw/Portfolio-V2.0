@@ -65,6 +65,14 @@ test("invalid documents and custom entity declarations are rejected", () => {
   );
   assert.throws(() => parseFeed("<rss><channel>", source), /Invalid feed XML/);
   assert.throws(
+    () => parseFeed("<rss><channel></rss>", source),
+    /Invalid feed XML: .*channel/,
+  );
+  assert.throws(
+    () => parseFeed("<feed></feed><feed></feed>", source),
+    /Invalid feed XML/,
+  );
+  assert.throws(
     () =>
       parseFeed(
         '<!DOCTYPE rss [<!ENTITY payload "x">]><rss><channel/></rss>',

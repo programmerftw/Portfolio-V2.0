@@ -4,13 +4,13 @@ A Next.js adaptation of the layout and interactions from [gregskril.com](https:/
 
 ## Run locally
 
-Requires Node.js 20.9 or newer. This workspace already has its own installed dependencies.
+Use Node.js 24 or newer. Node.js 20.19+ (20.x) and 22.13+ (22.x) also meet ESLint 10’s requirements.
 
 ```sh
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). For a fresh checkout, run `npm install` first.
+Open [localhost:3000](http://localhost:3000). For a fresh checkout, run `npm ci` first.
 
 ```sh
 npm run typecheck

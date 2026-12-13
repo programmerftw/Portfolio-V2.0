@@ -154,7 +154,7 @@ export function Portfolio() {
           >
             <div className="photos-head">
               <h2 className="section-title" id="photos-title">
-                From my little notebook
+                Through my lens...
               </h2>
               <p className="photos-hint">
                 <span className="fine">
