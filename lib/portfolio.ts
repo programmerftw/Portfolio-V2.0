@@ -20,7 +20,7 @@ export type Project = {
   year: string;
   category: ProjectCategory;
   tags: string[];
-  visual: "timetable" | "roadmap" | "portfolio" | "iphone" | "prediction";
+  visual: "attention" | "roadmap" | "portfolio" | "iphone" | "soda" | "prediction";
   featured: boolean;
   details: string[];
   liveUrl?: string;
@@ -39,7 +39,7 @@ export const projects: Project[] = [
     year: "2026",
     category: "AI & ML",
     tags: ["HTML", "JavaScript", "SVG"],
-    visual: "roadmap",
+    visual: "attention",
     featured: true,
     liveUrl: "https://programmerftw.github.io/llm-breakdown-/",
     sourceUrl: "https://github.com/programmerftw/llm-breakdown-",
@@ -113,7 +113,7 @@ export const projects: Project[] = [
     year: "2025",
     category: "Web development",
     tags: ["Next.js", "Three.js", "GSAP"],
-    visual: "iphone",
+    visual: "soda",
     featured: false,
     liveUrl: "https://soda-can-website-gsap.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Soda-Can-Website-GSAP",

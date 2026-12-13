@@ -1,0 +1,150 @@
+import type { Project } from "@/lib/portfolio";
+
+function Attention() {
+  const weights = [
+    [1],
+    [0.23, 0.77],
+    [0.56, 0.14, 0.3],
+    [0.1, 0.5, 0.32, 0.08],
+    [0.26, 0.07, 0.12, 0.08, 0.47],
+  ];
+  return (
+    <>
+      <path strokeDasharray="3 6" opacity=".5" d="M48 69v88M160 121v87M273 70v87" />
+      {[78, 39, 0].map((y) => (
+        <g key={y} transform={`translate(0 ${y})`}>
+          <path fill="var(--paper-2)" d="M48 68v8l111 54 114-53v-8" />
+          <path d="M159 122v8m8-5 5-7m2 4 5-7m2 4 4-6" />
+          <path fill="var(--paper)" d="M48 68 161 16l112 53-114 53Z" />
+        </g>
+      ))}
+      {/* Project a square causal attention map onto the top sheet. */}
+      <g transform="matrix(1 .47 -1 .47 161 21)" strokeWidth="1.5">
+        {weights.map((cells, row) =>
+          cells.map((weight, col) => (
+            <rect
+              key={`${row}-${col}`}
+              className="attention-cell"
+              x={col * 20 + 2} y={row * 20 + 2} width="16" height="16" rx="2"
+              fill="var(--line)" fillOpacity={weight}
+              style={{ animationDelay: `${row * 55}ms` }}
+            />
+          )),
+        )}
+        <path opacity=".45" strokeDasharray="2 5" d="M22 10h77M42 30h57M62 50h37M82 70h17" />
+      </g>
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" d="M204 199c71 13 111-9 85-43l-1 12m1-12 12 5" />
+      <path d="m52 29 9 10M74 21l2 12M39 45l13 4M249 28q13 1 14-14 0 13 12 14-12 0-13 13-1-12-13-13Z" />
+    </>
+  );
+}
+
+function Roadmap() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="m24 183 77-19 102 35 93-23-28-81-73 9-78-26-64 17Z" />
+      <path fill="var(--paper)" d="m101 164 16-86 78 26 8 95Z" />
+      <path d="m61 127 19-32 8 13 23-45 30 57-41-9m-3-20 13-6 8 6 3-6M72 109l9 6 6-7m36-23 12-18 35 62" fill="var(--paper)" />
+      <path d="m110 94-8 16m5-10-6 3m35-22 10 22M229 111l-7 9h14l-7-9v-8l-5 8h10l-5-8m0 17v5M245 119l-7 12h14l-7-12v17" />
+      <ellipse cx="66" cy="151" rx="10" ry="5" fill="var(--line)" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3" d="M66 151c22 11 27-25 57-18s-11 20 25 32c38 13 105-3 63-17s-31-23-2-39" />
+      <path d="M209 109q-2-38 0-84m-8 85 17-3" />
+      <path fill="var(--line)" d="M209 30c23-12 31 12 61-2l-10 17 10 11c-29 14-36-9-61 2Z" />
+      <path d="M169 62a15 15 0 1 0-30-8m13-23v-8m-23 18-8-6m54 4 6-7m-1 24 11-1" />
+    </>
+  );
+}
+
+function PortfolioScreen() {
+  return (
+    <>
+      <path d="M59 192q99 3 207-1M82 197l45 1m119-35c56-30 58 17 27 15" />
+      <path fill="var(--paper-2)" d="m85 32 23-11 134 4q8 1 8 9l-2 109-25 13-137-2Z" />
+      <path d="m222 36 22-9m-7 95v17m-5-15v17m10-21v17" />
+      <rect x="77" y="32" width="148" height="125" rx="9" fill="var(--paper)" />
+      <path fill="var(--hover)" d="M90 56q0-11 10-11 50-3 102 0 10 0 10 11l-1 58q0 9-10 9-56 2-101 0-10 0-10-9Z" />
+      <g stroke="var(--hover-ink)" strokeWidth="4">
+        <path d="m136 72-1 10m31-10-1 10m-29 11q13 16 28 0" />
+      </g>
+      <path d="M91 138h36m48 2h34M85 157l-28 28 155 1 12-29m-167 28v7m155-6v6l13-25-1-10" />
+      <path strokeDasharray="6 5" d="M91 166h116m-122 6h119m-128 6h29m67 0h29" />
+      <path d="M111 178h55m76 13c3-29 41-29 36 0Zm18-20-1 8m-11-2 29 1" />
+      <path className="sketch-cursor" fill="var(--line)" d="m184 92 6 34 8-9 11 16 7-5-11-16 13-3Z" />
+      <path d="m48 43 13 13M38 64l16 3m-8 20 11-6m212-22 3-11m4 18 10-6" />
+    </>
+  );
+}
+
+function Phone() {
+  return (
+    <g transform="rotate(12 160 110)">
+      <rect x="106" y="15" width="104" height="192" rx="19" fill="var(--paper-2)" />
+      <rect x="112" y="15" width="104" height="192" rx="19" fill="var(--paper)" />
+      <rect x="119" y="22" width="90" height="178" rx="14" />
+      <path d="M151 32h26" strokeWidth="7" />
+      <path d="m106 64-1 13m1 6-1 13m43 95h31M80 54l-13-7m23-4-6-16m151 129 8-12m-2 23 18-4" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="4" d="M124 156c132-97 49-128 22-64s36 87 58 26" />
+    </g>
+  );
+}
+
+function Soda() {
+  return (
+    <>
+      <g className="sketch-can">
+        <g transform="rotate(-13 160 110)">
+          <path fill="var(--paper)" d="M119 34v9l-9 14v119l10 16c2 10 80 10 81 0l9-16V57l-9-14v-9Z" />
+          <ellipse cx="160" cy="34" rx="42" ry="8" fill="var(--paper-2)" />
+          <ellipse cx="160" cy="33" rx="12" ry="3" />
+          <path d="M111 59q51 10 98 0m-97 114q48 12 96 0m-89 12q37 10 84 0M118 68v20m0 51v24" />
+          <path fill="var(--line)" d="M110 104q54-5 100-24v50q-53 16-100 20Z" />
+          <text x="160" y="126" textAnchor="middle" transform="rotate(-9 160 116)" fontSize="34" fontWeight="800" fill="var(--paper)" stroke="none">Fizzi</text>
+        </g>
+      </g>
+      <path d="M70 80 52 72m27-7L67 49m151-2 15-12m-7 26 17-5M72 171q13 0 13-16 0 16 12 16-12 1-12 16-1-16-13-16Z" />
+      <circle cx="56" cy="125" r="8" /><circle cx="76" cy="110" r="4" />
+      <circle cx="255" cy="106" r="10" /><circle cx="242" cy="134" r="5" />
+    </>
+  );
+}
+
+function Prediction() {
+  return (
+    <>
+      <path d="M47 28q-4 51-1 156 130 1 231-1M36 41l11-14 10 15m205 130 16 11-16 9" />
+      <g fill="var(--paper-2)">
+        {[[70, 132], [90, 150], [112, 96], [122, 127], [141, 81], [168, 99], [195, 50], [210, 75], [238, 40], [249, 62]].map(([x, y]) => (
+          <circle key={x} cx={x} cy={y} r="6" />
+        ))}
+      </g>
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="4" d="M58 155Q156 100 270 34" />
+    </>
+  );
+}
+
+const sketches = {
+  attention: Attention,
+  roadmap: Roadmap,
+  portfolio: PortfolioScreen,
+  iphone: Phone,
+  soda: Soda,
+  prediction: Prediction,
+};
+
+export function ProjectSketch({ visual }: { visual: Project["visual"] }) {
+  const Sketch = sketches[visual];
+  return (
+    <svg
+      className="project-sketch"
+      viewBox="0 0 320 220"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <Sketch />
+    </svg>
+  );
+}

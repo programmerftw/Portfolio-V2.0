@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { projects, profile } from "@/lib/portfolio";
 import { StoryUnderline } from "@/components/story-underline";
-import { StoryTheme } from "@/components/story-theme";
+import { InnerNav } from "@/components/inner-nav";
+import { ProjectSketch } from "@/components/project-sketch";
 
 export const metadata: Metadata = {
   title: "Projects · Ujjwal Balaji",
@@ -14,21 +15,8 @@ export default function ProjectsPage() {
   const sorted = [...projects].sort((a, b) => Number(b.year) - Number(a.year));
   return (
     <>
-      <StoryTheme />
       <div className="bk list">
-        <nav className="bk-top">
-          <Link className="bk-back" href="/">
-            ← Home
-          </Link>
-          <div className="inner-nav-links">
-            <Link className="inner-nav-link" href="/blog">
-              Blog →
-            </Link>
-            <Link className="inner-nav-link" href="/about">
-              About me ↗
-            </Link>
-          </div>
-        </nav>
+        <InnerNav page="/projects" />
         <header className="bk-head">
           <h1 className="bk-title">
             <StoryUnderline>Projects</StoryUnderline>
@@ -41,9 +29,12 @@ export default function ProjectsPage() {
           <ul className="pj-list">
             {sorted.map((project) => (
               <li key={project.id} id={project.id}>
-                <time className="pj-date" dateTime={project.year}>
-                  {project.year}
-                </time>
+                <div className="pj-margin">
+                  <time className="pj-date" dateTime={project.year}>
+                    {project.year}
+                  </time>
+                  <ProjectSketch visual={project.visual} />
+                </div>
                 <div>
                   <h2 className="pj-title">{project.title}</h2>
                   <p className="pj-desc">{project.description}</p>

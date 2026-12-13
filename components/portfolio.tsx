@@ -7,9 +7,14 @@ import { profile, projects } from "@/lib/portfolio";
 import { initStoryLine } from "@/lib/story/line";
 import { PORTRAIT, PORTRAIT_H, PORTRAIT_W } from "@/lib/story/portrait";
 import { CodingIllustration } from "@/components/coding-illustration";
+import { ProjectSketch } from "@/components/project-sketch";
 import { StoryEyes } from "@/components/story-eyes";
 import { StoryTheme } from "@/components/story-theme";
 import { NotebookPile } from "@/components/notebook-pile";
+
+const featured = projects.filter((project) => project.featured);
+// The continuous line circles the first row, even while the selection is being edited.
+const highlights = featured.length ? featured : projects.slice(0, 3);
 
 export function Portfolio() {
   useEffect(() => initStoryLine(), []);
@@ -80,6 +85,26 @@ export function Portfolio() {
                 <Link href="/about#experience">Genpact</Link>. On the side, I
                 explore AI & machine learning.
               </p>
+              <div className="hello-actions">
+                <a className="explore" href="#things">
+                  <span>
+                    Explore my work
+                    <svg viewBox="0 0 150 9" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M2 6Q53 0 148 4M140 5Q112 5 88 8" pathLength="1" />
+                    </svg>
+                  </span>
+                  <svg viewBox="0 0 28 24" aria-hidden="true">
+                    <path d="M2 4Q22 1 20 21M12 14l8 8 6-10" />
+                  </svg>
+                </a>
+                <a href={profile.resume} target="_blank" rel="noopener noreferrer">
+                  Résumé
+                  <svg viewBox="0 0 18 18" aria-hidden="true">
+                    <path d="M3 15 15 3M4 3h11v11" />
+                  </svg>
+                  <span className="sr-only"> (PDF, opens in a new tab)</span>
+                </a>
+              </div>
             </div>
           </div>
         </header>
@@ -122,7 +147,7 @@ export function Portfolio() {
               Some things I made
             </h2>
             <ul className="rows" id="a-rows">
-              {projects.map((project, index) => (
+              {highlights.map((project, index) => (
                 <li key={project.id}>
                   <Link href={`/projects#${project.id}`}>
                     <span className="r-name">
@@ -135,6 +160,10 @@ export function Portfolio() {
                     <span className="r-desc">{project.subtitle}</span>
                     <span className="r-arrow" aria-hidden="true">
                       ↗
+                    </span>
+                    <span className="r-preview" aria-hidden="true">
+                      <ProjectSketch visual={project.visual} />
+                      <span>{project.tags.join(" · ")}</span>
                     </span>
                   </Link>
                 </li>

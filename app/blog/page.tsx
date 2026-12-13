@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StoryUnderline } from "@/components/story-underline";
-import { StoryTheme } from "@/components/story-theme";
+import { InnerNav } from "@/components/inner-nav";
 import { blogPosts, formatBlogDate } from "@/lib/blog/posts";
 import { profile } from "@/lib/portfolio";
 
@@ -14,16 +14,8 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
-      <StoryTheme />
       <div className="bk list">
-        <nav className="bk-top">
-          <Link className="bk-back" href="/">
-            ← Home
-          </Link>
-          <Link className="inner-nav-link" href="/projects">
-            Projects →
-          </Link>
-        </nav>
+        <InnerNav page="/blog" />
         <header className="bk-head">
           <h1 className="bk-title">
             <StoryUnderline>Blog</StoryUnderline>

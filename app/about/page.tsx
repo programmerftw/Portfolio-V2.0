@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { experiences, profile, stack } from "@/lib/portfolio";
 import { StoryUnderline } from "@/components/story-underline";
-import { StoryTheme } from "@/components/story-theme";
+import { InnerNav } from "@/components/inner-nav";
 
 export const metadata: Metadata = {
   title: "About · Ujjwal Balaji",
@@ -14,21 +14,8 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <StoryTheme />
       <div className="bk list">
-        <nav className="bk-top">
-          <Link className="bk-back" href="/">
-            ← Home
-          </Link>
-          <a
-            className="inner-nav-link"
-            href={profile.resume}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Résumé ↗
-          </a>
-        </nav>
+        <InnerNav page="/about" />
         <header className="bk-head">
           <h1 className="bk-title">
             <StoryUnderline>A little about me</StoryUnderline>
@@ -50,6 +37,11 @@ export default function AboutPage() {
               </p>
               <p>
               I’m happiest when I’m building something, learning something, or helping someone else do the same. I enjoy turning ideas into practical solutions, exploring emerging technologies, and building intelligent applications that solve real-world problems.
+              </p>
+              <p>
+                <a href={profile.resume} target="_blank" rel="noopener noreferrer">
+                  Résumé ↗
+                </a>
               </p>
             </div>
           </div>

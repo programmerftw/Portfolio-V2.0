@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { StoryTheme } from "@/components/story-theme";
+import { InnerNav } from "@/components/inner-nav";
 import { blogPosts, getBlogPost, formatBlogDate } from "@/lib/blog/posts";
 import { profile } from "@/lib/portfolio";
 
@@ -39,16 +39,8 @@ export default async function BlogPostPage({ params }: Props) {
   const next = blogPosts[index + 1];
   return (
     <>
-      <StoryTheme />
       <div className="bk article">
-        <nav className="bk-top">
-          <Link className="bk-back" href="/blog">
-            ← Blog
-          </Link>
-          <Link className="inner-nav-link" href="/">
-            Home →
-          </Link>
-        </nav>
+        <InnerNav page="article" />
         <main className="post">
           <header className="post-head">
             <p className="bk-kicker">
