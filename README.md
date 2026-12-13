@@ -22,7 +22,7 @@ npm start
 
 ## Pages and interactions
 
-- `/`: an introduction, coding illustration, projects, draggable notebook, and contact links.
+- `/`: an introduction, coding illustration, projects, “Through my lens” photo pile, and contact links.
 - `/projects`: project descriptions, technologies, and available website/source links.
 - `/about`: experience, education, mentoring, community work, and tools.
 - `/blog`: your Hashnode articles, newest first, in the same visual style as the projects page.
@@ -55,7 +55,7 @@ npm run blog:import-local -- /path/to/articles
 
 Hashnode is the only imported platform. The homepage’s “My writing” button opens `/blog`; platform profile links remain available in the contact section.
 
-The line draws the portrait and follows scrolling through the page. Eyes follow the pointer and blink. Notebook pages can be dragged; clicking or pressing Enter opens a lightbox. Mechanical keyboard stickers sit on the original bread stickers’ corners and can also be dragged. Click a key, or focus a keyboard and press Enter, Space, or a letter, to animate a key press and hear a locally generated mechanical switch sound. Audio starts only after an interaction and needs no downloads. The lightbox supports arrow keys, previous/next buttons, touch swipes, Escape, and returning focus to the print. The theme follows the system preference and remembers a manual choice. Reduced motion displays the complete line, skips animated transitions, and highlights keyboard presses without moving the keys.
+The line draws the portrait and follows scrolling through the page. Eyes follow the pointer and blink. Photos can be dragged; clicking or pressing Enter opens a lightbox. Mechanical keyboard stickers sit on the original bread stickers’ corners and can also be dragged. Click a key, or focus a keyboard and press Enter, Space, or a letter, to animate a key press and hear a locally generated mechanical switch sound. Audio starts only after an interaction and needs no downloads. The lightbox supports arrow keys, previous/next buttons, touch swipes, Escape, and returning focus to the print. The theme follows the system preference and remembers a manual choice. Reduced motion displays the complete line, skips animated transitions, and highlights keyboard presses without moving the keys.
 
 ## Personalize
 
@@ -65,10 +65,10 @@ The line draws the portrait and follows scrolling through the page. Eyes follow 
 - Colors and layout: `app/globals.css`.
 - Line portrait: `lib/story/portrait.js`.
 - Coding illustration: `components/coding-illustration.tsx`.
-- Notebook pages: `public/images/notebook/` and `lib/story/notebook.ts`.
+- Photos and their descriptions: `public/images/notebook/` and `lib/story/notebook.ts`.
 - Profile image and résumé: `public/images/ujjwal-profile.webp` and `public/ujjwal-balaji-resume.pdf`. The square profile crop is derived from the original photo at `public/images/ujjwal.png`.
 
-The camera-roll concept is adapted into an illustrated notebook using Ujjwal’s projects and interests. It does not use Greg’s personal photos. Replace the entries with your own photos to turn it into a camera roll; update each entry’s width, height, alt text, and caption.
+“Through my lens” shows 12 personal photos in a loose collage with two, three, or four columns. Each photo keeps its natural proportions; placing the next photo in the shortest column balances mixed image sizes. The gallery assets are browser-ready WebP images with a maximum dimension of 1920 pixels. Update `alt` and `caption` in `lib/story/notebook.ts` to add your descriptions. When replacing a photo, update its `src`, `w`, and `h` to match the oriented image.
 
 ## Sources and verification
 
@@ -76,7 +76,7 @@ The design was inspected from `gregskril.com-main/` and the screenshots in `refe
 
 Personal facts and the résumé came from the existing local `portfolio-v2` project and its public résumé. The newer portfolio data supplied current employment at Genpact. Exact repository links were only available for the previous portfolio; other projects link to the verified GitHub profile until `sourceUrl`/`liveUrl` are added.
 
-The continuous-line regression check validates finite drawing geometry and lifecycle cleanup at seven widths, including the mobile breakpoint. Blog tests cover RSS/Atom parsing, HTML sanitization, pagination, archive retention, and Markdown rendering. Browser startup and local servers are blocked by the current agent sandbox, so full visual and interaction testing in a browser remains a manual check.
+The continuous-line regression check validates finite drawing geometry and lifecycle cleanup at seven widths, including the mobile breakpoint. Blog tests cover RSS/Atom parsing, HTML sanitization, pagination, archive retention, and Markdown rendering. The photo gallery was checked in a browser at 320, 390, 566, 820, 935, and 1440 pixels, including all image loads, natural proportions, lightbox navigation, touch, focus return, dragging, keyboard stickers, and server-rendered layout.
 
 See `NOTICES.md` for reference credits.
 

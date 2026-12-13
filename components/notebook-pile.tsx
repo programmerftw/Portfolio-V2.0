@@ -315,7 +315,7 @@ export function NotebookPile() {
             key={print.id}
             className={`print ${current === index ? "lifted" : ""}`}
             data-i={index}
-            aria-label={`Open notebook page: ${print.alt}`}
+            aria-label={`Open photo: ${print.alt}`}
             style={
               {
                 "--ar": `${print.w} / ${print.h}`,
@@ -369,14 +369,14 @@ export function NotebookPile() {
         <button
           className="closer-close"
           onClick={close}
-          aria-label="Close notebook"
+          aria-label="Close photo"
         >
           <X size={24} />
         </button>
         <button
           className="closer-prev"
           onClick={() => step(-1)}
-          aria-label="Previous notebook page"
+          aria-label="Previous photo"
         >
           <ChevronLeft size={26} />
         </button>
@@ -405,6 +405,11 @@ export function NotebookPile() {
               width={notebook[current].w}
               height={notebook[current].h}
               alt={notebook[current].alt}
+              style={
+                {
+                  "--photo-ratio": notebook[current].w / notebook[current].h,
+                } as CSSProperties
+              }
               className={
                 notebook[current].w > notebook[current].h
                   ? "landscape"
@@ -423,7 +428,7 @@ export function NotebookPile() {
         <button
           className="closer-next"
           onClick={() => step(1)}
-          aria-label="Next notebook page"
+          aria-label="Next photo"
         >
           <ChevronRight size={26} />
         </button>

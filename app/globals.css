@@ -1177,10 +1177,10 @@ a {
   box-shadow: 0 14px 60px #0002;
 }
 .notebook-figure > .portrait {
-  width: min(450px, calc((100dvh - 155px) * 0.75));
+  width: min(450px, 76vw, calc((100dvh - 155px) * var(--photo-ratio)));
 }
 .notebook-figure > .landscape {
-  width: min(950px, 76vw);
+  width: min(950px, 76vw, calc((100dvh - 155px) * var(--photo-ratio)));
 }
 .notebook-figure figcaption {
   display: flex;
@@ -1366,10 +1366,10 @@ a {
     max-height: calc(100dvh - 175px);
   }
   .notebook-figure > .portrait {
-    width: min(450px, 92vw, calc((100dvh - 175px) * 0.75));
+    width: min(450px, 92vw, calc((100dvh - 175px) * var(--photo-ratio)));
   }
   .notebook-figure > .landscape {
-    width: 92vw;
+    width: min(92vw, calc((100dvh - 175px) * var(--photo-ratio)));
   }
   .notebook-figure figcaption {
     font-size: 0.85rem;
