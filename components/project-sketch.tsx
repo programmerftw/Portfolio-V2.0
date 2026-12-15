@@ -170,6 +170,22 @@ function Plagiarism() {
   );
 }
 
+function Scheduler() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="M54 40h212v148H54Z" />
+      <rect x="48" y="34" width="224" height="152" rx="12" fill="var(--paper)" />
+      <path d="M70 62h180M94 48v132M142 48v132M190 48v132M238 48v132" />
+      <path d="M70 90h180M70 118h180M70 146h180" opacity=".55" />
+      <rect x="102" y="70" width="32" height="16" rx="3" fill="var(--line)" stroke="none" />
+      <rect x="150" y="98" width="32" height="16" rx="3" fill="var(--hover)" stroke="var(--hover-ink)" />
+      <rect x="198" y="126" width="32" height="16" rx="3" fill="var(--line)" stroke="none" opacity=".7" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3" d="M64 176c40-28 70 8 108-18 30-20 58 4 92 12" />
+      <path d="M40 56l-10-8m14-12-6-14m236 98 12-8m0 22 14 4" />
+    </>
+  );
+}
+
 const sketches = {
   attention: Attention,
   roadmap: Roadmap,
@@ -180,6 +196,7 @@ const sketches = {
   bot: Bot,
   vday: Vday,
   plagiarism: Plagiarism,
+  scheduler: Scheduler,
 };
 
 export function ProjectSketch({ visual }: { visual: Project["visual"] }) {

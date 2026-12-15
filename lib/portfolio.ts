@@ -29,7 +29,8 @@ export type Project = {
     | "prediction"
     | "bot"
     | "vday"
-    | "plagiarism";
+    | "plagiarism"
+    | "scheduler";
   featured: boolean;
   details: string[];
   liveUrl?: string;
@@ -189,6 +190,25 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "exam-scheduler",
+    title: "Exam Scheduler",
+    subtitle: "Timetables that respect faculty availability and room bookings.",
+    description:
+      "A dynamic exam timetable generator that helps schools and colleges avoid scheduling conflicts between faculty availability and room bookings.",
+    year: "2025",
+    category: "Web development",
+    tags: ["Next.js", "TypeScript", "Prisma"],
+    visual: "scheduler",
+    featured: false,
+    liveUrl: "https://exam-scheduler-nu.vercel.app/",
+    sourceUrl: "https://github.com/programmerftw/Exam-Scheduler",
+    details: [
+      "Built a timetable generation system that balances faculty availability against room capacity and exam slots.",
+      "Added schedule management with export support for PDF and spreadsheet workflows.",
+      "Shipped with Next.js, TypeScript, Prisma, and a form-driven UI for configuring courses, faculty, and rooms.",
+    ],
+  },
+  {
     id: "valorant-bot",
     title: "Valorant Esports Bot",
     subtitle: "VCT news, live scores, and match results in Discord.",
@@ -231,7 +251,7 @@ export const experiences = [
     ],
   },
   {
-    company: "Independent",
+    company: "Freelance Developer",
     role: "Full Stack Developer · Freelance",
     dates: "May 2024 — May 2025",
     current: false,
