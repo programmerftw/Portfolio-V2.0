@@ -1,6 +1,6 @@
 # Ujjwal Balaji’s portfolio
 
-A Next.js adaptation of the layout and interactions from [gregskril.com](https://gregskril.com/), based on the supplied source repository and five screenshots. The page keeps the spacious introduction, rounded typography, continuous line animation, outlined buttons, project rows, and draggable collage. Personal content, illustrations, and colors belong to Ujjwal’s version.
+A personal Next.js site with a spacious introduction, continuous line animation, project rows, writing, and a draggable photo collage. Early layout inspiration came from [gregskril.com](https://gregskril.com/).
 
 ## Run locally
 
@@ -70,15 +70,9 @@ The line draws the portrait and follows scrolling through the page. Eyes follow 
 
 “Through my lens” shows 12 personal photos in a loose collage with two, three, or four columns. Each photo keeps its natural proportions; placing the next photo in the shortest column balances mixed image sizes. The gallery assets are browser-ready WebP images with a maximum dimension of 1920 pixels. Update `alt` and `caption` in `lib/story/notebook.ts` to add your descriptions. When replacing a photo, update its `src`, `w`, and `h` to match the oriented image.
 
-## Sources and verification
-
-The design was inspected from `gregskril.com-main/` and the screenshots in `referance/`. Those folders are excluded from application linting, typechecking, and version control. The running app does not depend on the reference folder.
-
-Personal facts and the résumé came from the existing local `portfolio-v2` project and its public résumé. The newer portfolio data supplied current employment at Genpact. Exact repository links were only available for the previous portfolio; other projects link to the verified GitHub profile until `sourceUrl`/`liveUrl` are added.
+## Verification
 
 The continuous-line regression check validates finite drawing geometry and lifecycle cleanup at seven widths, including the mobile breakpoint. Blog tests cover RSS/Atom parsing, HTML sanitization, pagination, archive retention, and Markdown rendering. The photo gallery was checked in a browser at 320, 390, 566, 820, 935, and 1440 pixels, including all image loads, natural proportions, lightbox navigation, touch, focus return, dragging, keyboard stickers, and server-rendered layout.
-
-See `NOTICES.md` for reference credits.
 
 ## Deploy
 

@@ -1,5 +1,4 @@
-/* Layout and type proportions adapted from gskril/gregskril.com.
-   Ujjwal's palette: evergreen ink, warm paper, and terracotta details. */
+/* Ujjwal's palette: evergreen ink, warm paper, and terracotta details. */
 :root {
   --pangram: var(--font-pangram), ui-rounded, system-ui, sans-serif;
   --compact: var(--font-compact), ui-rounded, system-ui, sans-serif;
