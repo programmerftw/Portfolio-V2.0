@@ -1536,6 +1536,14 @@ a {
   opacity: 0.75;
   margin-bottom: 0.7rem;
 }
+.about-notes {
+  margin: 0.85rem 0 0.35rem;
+}
+.about-notes li {
+  display: list-item;
+  padding: 0.15rem 0;
+  border: 0;
+}
 .about-tools {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -122,6 +122,54 @@ function Prediction() {
   );
 }
 
+function Bot() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="M54 38h212v126H54Z" />
+      <rect x="48" y="32" width="224" height="138" rx="14" fill="var(--paper)" />
+      <path d="M72 52h52M72 64h34" strokeWidth="5" />
+      <path fill="var(--hover)" d="M68 84h184v58H68Z" />
+      <path stroke="var(--hover-ink)" d="M84 102h48M84 116h78M84 128h36m96-26h40M200 116h48" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M92 168c18 24 48 28 78 8 22-14 41-8 58 6" />
+      <circle cx="78" cy="188" r="10" fill="var(--line)" stroke="none" />
+      <circle cx="108" cy="196" r="6" fill="var(--line)" stroke="none" />
+      <path d="M236 188c18-2 28 14 14 22-18 10-46 4-54-10 8 2 22 0 40-12Z" fill="var(--paper-2)" />
+      <path d="M40 58l-12-8m18-10-8-14m236 86 14-8m-4 22 16 2" />
+    </>
+  );
+}
+
+function Vday() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="m72 78 88-42 88 42v78l-88 38-88-38Z" />
+      <path fill="var(--paper)" d="M80 86v62l80 34 80-34V86L160 124Z" />
+      <path d="m80 86 80 38 80-38M160 124v58" />
+      <path fill="var(--line)" d="M160 54c18-28 58-8 46 24-6 16-28 34-46 48-18-14-40-32-46-48-12-32 28-52 46-24Z" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3" d="M58 150c22-36 12-78 38-96 28 40 54-8 86 22 18 16 12 54 42 72" />
+      <path d="M48 62q8-18 22-8m0 0q-6 14-18 10m198-4q10-16 24-6-8 16-20 10m-4 118 14 10-14 8M62 176l-12 12 14 6" />
+    </>
+  );
+}
+
+function Plagiarism() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="M78 42h118v148H78Z" />
+      <rect x="58" y="36" width="118" height="148" rx="6" fill="var(--paper)" />
+      <path d="M76 62h82M76 80h68M76 98h74M76 116h52" strokeDasharray="5 6" />
+      <g transform="translate(78 18)">
+        <rect x="58" y="36" width="118" height="148" rx="6" fill="var(--paper)" />
+        <path d="M76 62h82M76 80h68M76 98h74M76 116h52" />
+        <path fill="var(--hover)" d="M72 132h90v28H72Z" />
+        <path stroke="var(--hover-ink)" d="M84 146h66" strokeWidth="4" />
+      </g>
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M48 168c36-42 72-18 108-52 28-26 62-8 94 18" />
+      <path d="M42 58l-12-6m16-14-8-12m236 96 12-10m-2 24 16 4" />
+    </>
+  );
+}
+
 const sketches = {
   attention: Attention,
   roadmap: Roadmap,
@@ -129,6 +177,9 @@ const sketches = {
   iphone: Phone,
   soda: Soda,
   prediction: Prediction,
+  bot: Bot,
+  vday: Vday,
+  plagiarism: Plagiarism,
 };
 
 export function ProjectSketch({ visual }: { visual: Project["visual"] }) {

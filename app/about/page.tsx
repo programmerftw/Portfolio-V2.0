@@ -62,6 +62,13 @@ export default function AboutPage() {
                       {experience.role} · {experience.location}
                     </p>
                     <p>{experience.summary}</p>
+                    {experience.details.length > 0 && (
+                      <ul className="project-notes about-notes">
+                        {experience.details.map((detail) => (
+                          <li key={detail}>{detail}</li>
+                        ))}
+                      </ul>
+                    )}
                     <p className="project-stack">
                       {experience.tags.join(" · ")}
                     </p>
