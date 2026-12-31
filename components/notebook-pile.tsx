@@ -197,7 +197,7 @@ export function NotebookPile() {
           moved = true;
           dragging = true;
           item.moved = true;
-          if (!item.sticker) item.element.style.zIndex = `${++topZ}`;
+          if (!item.sticker) item.element.style.setProperty("--z", `${++topZ}`);
           item.element.classList.add("dragging");
         }
         velocity =
@@ -224,7 +224,7 @@ export function NotebookPile() {
         }
       };
       const click = (event: MouseEvent) => {
-        if (moved || cancelled) {
+        if (event.detail !== 0 && (moved || cancelled)) {
           event.preventDefault();
           event.stopPropagation();
           moved = false;
@@ -232,7 +232,7 @@ export function NotebookPile() {
           return;
         }
         if (item.sticker) return;
-        item.element.style.zIndex = `${++topZ}`;
+        item.element.style.setProperty("--z", `${++topZ}`);
         openedFrom.current = item.element;
         setCurrent(item.index);
       };
@@ -315,12 +315,13 @@ export function NotebookPile() {
             key={print.id}
             className={`print ${current === index ? "lifted" : ""}`}
             data-i={index}
+            data-photo={print.id}
             aria-label={`Open photo: ${print.alt}`}
             style={
               {
                 "--ar": `${print.w} / ${print.h}`,
                 "--r": `${firstLayout.items[index].r}deg`,
-                zIndex: index + 1,
+                "--z": index + 1,
               } as CSSProperties
             }
             draggable={false}
@@ -333,6 +334,9 @@ export function NotebookPile() {
               sizes="(max-width: 566px) 48vw, (max-width: 935px) 32vw, 270px"
               draggable={false}
             />
+            <span className="print-caption" aria-hidden="true">
+              {print.caption}
+            </span>
           </button>
         ))}
         <KeyboardSticker corner="top-right" />
@@ -402,6 +406,7 @@ export function NotebookPile() {
           {current !== null && (
             <Image
               src={notebook[current].src}
+              loading="eager"
               width={notebook[current].w}
               height={notebook[current].h}
               alt={notebook[current].alt}
@@ -418,7 +423,7 @@ export function NotebookPile() {
               sizes="90vw"
             />
           )}
-          <figcaption id="notebook-caption">
+          <figcaption id="notebook-caption" aria-live="polite">
             {current !== null && notebook[current].caption}
             <span>
               {current !== null ? current + 1 : 0} / {notebook.length}
