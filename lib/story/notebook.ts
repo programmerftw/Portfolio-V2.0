@@ -2,12 +2,12 @@
 // Dimensions match the oriented, optimized images; keep them with their photo.
 export const notebook = [
   {
-    id: "kedarnath",
-    src: "/images/notebook/kedarnath.webp",
-    w: 1440,
+    id: "darchula",
+    src: "/images/notebook/darchula.webp",
+    w: 1080,
     h: 1920,
-    alt: "Kedarnath",
-    caption: "Kedarnath",
+    alt: "A rocky river running through the hills of Darchula, Nepal",
+    caption: "Darchula",
   },
   {
     id: "nyc",
@@ -34,12 +34,12 @@ export const notebook = [
     caption: "Jaipur",
   },
   {
-    id: "cp",
-    src: "/images/notebook/cp.webp",
-    w: 1200,
-    h: 1600,
-    alt: "CP",
-    caption: "CP",
+    id: "biennale",
+    src: "/images/notebook/biennale.webp",
+    w: 1206,
+    h: 1386,
+    alt: "A blue mosaic figure lit at night during the Biennale",
+    caption: "Biennale",
   },
   {
     id: "cloudy",
