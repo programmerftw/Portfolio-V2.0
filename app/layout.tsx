@@ -64,14 +64,16 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f0e7" },
-    { media: "(prefers-color-scheme: dark)", color: "#142421" },
-  ],
+  themeColor: "#142421",
 };
 
-// Apply the saved theme before paint. Storage can be unavailable in private browsers.
-const themeScript = `try { var t = localStorage.getItem('ujjwal-theme'); document.documentElement.dataset.theme = t === 'dark' || t === 'light' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } catch(e) { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }`;
+// Keep the server-rendered dark theme unless the visitor explicitly chose light.
+const themeScript = `try {
+  if (localStorage.getItem('ujjwal-theme') === 'light') {
+    document.documentElement.dataset.theme = 'light';
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#f6f0e7');
+  }
+} catch { /* Storage may be unavailable. */ }`;
 
 export default function RootLayout({
   children,
@@ -79,6 +81,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-theme="dark"
       data-scroll-behavior="smooth"
       className={`${pangram.variable} ${compact.variable}`}
       suppressHydrationWarning

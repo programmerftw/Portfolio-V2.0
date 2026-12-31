@@ -7,6 +7,9 @@ export function StoryTheme() {
     const theme =
       document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = theme;
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", theme === "dark" ? "#142421" : "#f6f0e7");
     try {
       localStorage.setItem("ujjwal-theme", theme);
     } catch {
