@@ -31,7 +31,8 @@ export type Project = {
     | "vday"
     | "plagiarism"
     | "scheduler"
-    | "nightline";
+    | "nightline"
+    | "jevdrive";
   featured: boolean;
   details: string[];
   liveUrl?: string;
@@ -41,6 +42,25 @@ export type Project = {
 // Project repositories were not individually linked in the local source.
 // Keep sourceUrl optional rather than guessing repository names.
 export const projects: Project[] = [
+  {
+    id: "jev-drive",
+    title: "Jev Drive",
+    subtitle: "A city car that decides with Jev, in real time.",
+    description:
+      "A 3D urban driving simulation where Jev System One reads the live road and chooses the car’s next move from a confidence score — in a fraction of a second, at very low cost.",
+    year: "2026",
+    category: "AI & ML",
+    tags: ["Next.js", "Three.js", "Rapier", "Jev"],
+    visual: "jevdrive",
+    featured: false,
+    liveUrl: "https://jev-car-game.vercel.app/",
+    sourceUrl: "https://github.com/programmerftw/jev-car-game",
+    details: [
+      "Jev, a System One decision model, takes the live scene — gaps, lanes, signals, and obstacles — and picks accelerate, brake, hold, or a lane change.",
+      "Each answer comes with probabilities and a confidence score. The simulator validates that choice against fresh state, then a safety layer can still brake.",
+      "Decisions land in a fraction of a second. Across about 20 million tokens — 1.8 million input, the rest output — the run cost about $0.07.",
+    ],
+  },
   {
     id: "night-line",
     title: "Night Line",

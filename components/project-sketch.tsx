@@ -204,6 +204,29 @@ function NightLine() {
   );
 }
 
+function JevDrive() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="M34 46h252v144H34Z" />
+      <path d="M46 176c36-10 48-58 92-78 50-24 86 10 138-16" />
+      <path d="M42 190c40-12 54-54 98-74 52-24 88 12 140-12" opacity=".4" />
+      <path d="M168 58v22M168 96v18M168 130v16" strokeDasharray="4 7" opacity=".55" />
+      <g transform="rotate(-14 142 132)">
+        <path fill="var(--paper)" d="M88 122h86l16 10v16H80Z" />
+        <path fill="var(--paper-2)" d="M112 122l12-18h40l14 18" />
+        <path d="M118 112h36" />
+        <circle cx="104" cy="150" r="8" fill="var(--paper-2)" />
+        <circle cx="176" cy="150" r="8" fill="var(--paper-2)" />
+      </g>
+      <path fill="var(--paper)" d="M214 52h62v62h-62Z" />
+      <path d="M224 68h28M224 80h40M224 92h22" strokeWidth="4" />
+      <path d="M224 104h36" stroke="var(--line)" strokeWidth="4" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M58 168c42-48 78-16 112-54 22-26 54-14 88 10" />
+      <path d="M38 40l-8-12m20-4 4-12m224 148 12-6m-2 18 14 4" />
+    </>
+  );
+}
+
 const sketches = {
   attention: Attention,
   roadmap: Roadmap,
@@ -216,6 +239,7 @@ const sketches = {
   plagiarism: Plagiarism,
   scheduler: Scheduler,
   nightline: NightLine,
+  jevdrive: JevDrive,
 };
 
 export function ProjectSketch({ visual }: { visual: Project["visual"] }) {
