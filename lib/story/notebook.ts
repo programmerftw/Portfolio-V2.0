@@ -23,7 +23,7 @@ export const notebook = [
     w: 1920,
     h: 1440,
     alt: "A temple lit in pink at dusk",
-    caption: "Temple",
+    caption: "Sanwaliya Seth Temple, Rajasthan",
   },
   {
     id: "jaipur",
