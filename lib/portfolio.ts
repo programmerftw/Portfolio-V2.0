@@ -63,25 +63,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: "genrec",
-    title: "GenRec, Unpacked",
-    subtitle: "How Netflix turns language models into recommendation rankers.",
-    description:
-      "An interactive, plain-English guide to GenRec: viewing history as language, catalog scoring, and the paper’s evidence.",
-    year: "2026",
-    category: "AI & ML",
-    tags: ["HTML", "JavaScript", "CSS"],
-    visual: "genrec",
-    featured: false,
-    liveUrl: "https://programmerftw.github.io/netflix-genrec-research-paper/",
-    sourceUrl: "https://github.com/programmerftw/netflix-genrec-research-paper",
-    details: [
-      "Built a visual explainer of Netflix’s GenRec paper, from why a new ranker through architecture, training, context, and results.",
-      "Added labs you can drive: a live ranking pipeline, scoring bench, reward-weighted learning, context editor, MRR, and prefill vs decoding.",
-      "Shipped as a static site with vanilla HTML, CSS, and JavaScript. The demos are teaching analogies, independent of Netflix.",
-    ],
-  },
-  {
     id: "night-line",
     title: "Night Line",
     subtitle: "A downhill skate run through a rainy neon city.",
@@ -98,6 +79,25 @@ export const projects: Project[] = [
       "Neon-lit, neon-inspired, neon-themed game with 2000+ visitors in 24 hours.",
       "Built the ride physics at a fixed 120 steps per second: carving, ollies, flips, grinds, and landings.",
       "Stabilized the board and rider so the line stays readable — auto-follow on bends, straighten when you let go, rail lock, and a camera that holds through speed and crashes.",
+    ],
+  },
+  {
+    id: "genrec",
+    title: "GenRec, Unpacked",
+    subtitle: "How Netflix turns language models into recommendation rankers.",
+    description:
+      "An interactive, plain-English guide to GenRec: viewing history as language, catalog scoring, and the paper’s evidence.",
+    year: "2026",
+    category: "AI & ML",
+    tags: ["HTML", "JavaScript", "CSS"],
+    visual: "genrec",
+    featured: false,
+    liveUrl: "https://programmerftw.github.io/netflix-genrec-research-paper/",
+    sourceUrl: "https://github.com/programmerftw/netflix-genrec-research-paper",
+    details: [
+      "Built a visual explainer of Netflix’s GenRec paper, from why a new ranker through architecture, training, context, and results.",
+      "Added labs you can drive: a live ranking pipeline, scoring bench, reward-weighted learning, context editor, MRR, and prefill vs decoding.",
+      "Shipped as a static site with vanilla HTML, CSS, and JavaScript. The demos are teaching analogies, independent of Netflix.",
     ],
   },
   {

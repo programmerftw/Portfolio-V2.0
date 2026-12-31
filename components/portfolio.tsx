@@ -14,7 +14,12 @@ import { NotebookPile } from "@/components/notebook-pile";
 
 const featured = projects.filter((project) => project.featured);
 // The continuous line circles the first row, even while the selection is being edited.
-const highlights = featured.length ? featured : projects.slice(0, 3);
+const highlights = featured.length
+  ? [
+      ...featured.filter((project) => project.id === "llm-breakdown"),
+      ...featured.filter((project) => project.id !== "llm-breakdown"),
+    ]
+  : projects.slice(0, 3);
 
 export function Portfolio() {
   useEffect(() => initStoryLine(), []);
