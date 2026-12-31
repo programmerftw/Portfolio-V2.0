@@ -32,7 +32,8 @@ export type Project = {
     | "plagiarism"
     | "scheduler"
     | "nightline"
-    | "jevdrive";
+    | "jevdrive"
+    | "genrec";
   featured: boolean;
   details: string[];
   liveUrl?: string;
@@ -59,6 +60,25 @@ export const projects: Project[] = [
       "Jev, a System One decision model, takes the live scene — gaps, lanes, signals, and obstacles — and picks accelerate, brake, hold, or a lane change.",
       "Each answer comes with probabilities and a confidence score. The simulator validates that choice against fresh state, then a safety layer can still brake.",
       "Decisions land in a fraction of a second. Across about 20 million tokens — 1.8 million input, the rest output — the run cost about $0.07.",
+    ],
+  },
+  {
+    id: "genrec",
+    title: "GenRec, Unpacked",
+    subtitle: "How Netflix turns language models into recommendation rankers.",
+    description:
+      "An interactive, plain-English guide to GenRec: viewing history as language, catalog scoring, and the paper’s evidence.",
+    year: "2026",
+    category: "AI & ML",
+    tags: ["HTML", "JavaScript", "CSS"],
+    visual: "genrec",
+    featured: false,
+    liveUrl: "https://programmerftw.github.io/netflix-genrec-research-paper/",
+    sourceUrl: "https://github.com/programmerftw/netflix-genrec-research-paper",
+    details: [
+      "Built a visual explainer of Netflix’s GenRec paper, from why a new ranker through architecture, training, context, and results.",
+      "Added labs you can drive: a live ranking pipeline, scoring bench, reward-weighted learning, context editor, MRR, and prefill vs decoding.",
+      "Shipped as a static site with vanilla HTML, CSS, and JavaScript. The demos are teaching analogies, independent of Netflix.",
     ],
   },
   {

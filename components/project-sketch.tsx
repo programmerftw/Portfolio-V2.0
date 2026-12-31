@@ -227,6 +227,27 @@ function JevDrive() {
   );
 }
 
+function GenRec() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="M40 42h118v150H40Z" />
+      <rect x="34" y="36" width="118" height="150" rx="6" fill="var(--paper)" />
+      <path d="M52 58h82M52 74h68M52 90h76M52 106h54" strokeDasharray="5 6" />
+      <path fill="var(--hover)" d="M52 128h82v36H52Z" />
+      <path stroke="var(--hover-ink)" d="M64 146h58" strokeWidth="4" />
+      <g transform="translate(148 48)">
+        <rect x="18" y="8" width="92" height="22" rx="4" fill="var(--paper)" />
+        <rect x="8" y="42" width="92" height="22" rx="4" fill="var(--paper-2)" />
+        <rect x="22" y="76" width="92" height="22" rx="4" fill="var(--paper)" />
+        <rect x="12" y="110" width="92" height="22" rx="4" fill="var(--paper)" opacity=".85" />
+        <path d="M30 19h48M20 53h52M34 87h44M24 121h40" />
+      </g>
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M156 168c28-18 42 8 70-16 18-16 36-6 52 8" />
+      <path d="M28 48l-10-8m16-10-6-14m246 138 12-6m-2 20 14 4" />
+    </>
+  );
+}
+
 const sketches = {
   attention: Attention,
   roadmap: Roadmap,
@@ -240,6 +261,7 @@ const sketches = {
   scheduler: Scheduler,
   nightline: NightLine,
   jevdrive: JevDrive,
+  genrec: GenRec,
 };
 
 export function ProjectSketch({ visual }: { visual: Project["visual"] }) {
