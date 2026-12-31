@@ -53,7 +53,7 @@ export const projects: Project[] = [
     category: "AI & ML",
     tags: ["Next.js", "Three.js", "Rapier", "Jev"],
     visual: "jevdrive",
-    featured: false,
+    featured: true,
     liveUrl: "https://jev-car-game.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/jev-car-game",
     details: [
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     category: "Web development",
     tags: ["JavaScript", "Three.js", "Jolt Physics"],
     visual: "nightline",
-    featured: false,
+    featured: true,
     liveUrl: "https://night-line.ujjwalbalaji.workers.dev/",
     sourceUrl: "https://github.com/programmerftw/Night-Line",
     details: [
@@ -116,7 +116,7 @@ export const projects: Project[] = [
     details: [
       "Built a interactive explainer tracing attention, memory, routing, and residuals from GPT-2 to Kimi K3.",
       "Designed live diagrams and mini-simulations for attention, KV cache, linear memory, MoE, and hybrid stacks.",
-      "Shipped as a static site with vanilla HTML, CSS, JavaScript, SVG, and KaTeX — no build step required.",
+      "Shipped as a static site with vanilla HTML, CSS, JavaScript, SVG, and KaTeX — 10k visitors in 24 hours.",
     ],
   },
   {
@@ -167,7 +167,7 @@ export const projects: Project[] = [
     category: "Web development",
     tags: ["React", "TypeScript", "Shadcn UI"],
     visual: "portfolio",
-    featured: true,
+    featured: false,
     liveUrl: "https://portfolio-website-khaki-sigma.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/portfolio-website",
     details: [
