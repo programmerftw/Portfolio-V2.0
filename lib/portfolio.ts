@@ -38,6 +38,7 @@ export type Project = {
   note?: string;
   details: string[];
   liveUrl?: string;
+  liveLabel?: string;
   sourceUrl?: string;
 };
 
@@ -56,6 +57,7 @@ export const projects: Project[] = [
     visual: "jevdrive",
     featured: true,
     note: "20M tokens · $0.07",
+    liveLabel: "Try simulation",
     liveUrl: "https://jev-car-game.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/jev-car-game",
     details: [
@@ -76,6 +78,7 @@ export const projects: Project[] = [
     visual: "nightline",
     featured: true,
     note: "2K+ visitors on launch day",
+    liveLabel: "Play game",
     liveUrl: "https://night-line.ujjwalbalaji.workers.dev/",
     sourceUrl: "https://github.com/programmerftw/Night-Line",
     details: [
@@ -95,6 +98,7 @@ export const projects: Project[] = [
     tags: ["HTML", "JavaScript", "CSS"],
     visual: "genrec",
     featured: false,
+    liveLabel: "Explore paper",
     liveUrl: "https://programmerftw.github.io/netflix-genrec-research-paper/",
     sourceUrl: "https://github.com/programmerftw/netflix-genrec-research-paper",
     details: [
@@ -115,6 +119,7 @@ export const projects: Project[] = [
     visual: "attention",
     featured: true,
     note: "10K visitors in 24 hours",
+    liveLabel: "Explore architectures",
     liveUrl: "https://programmerftw.github.io/llm-breakdown-/",
     sourceUrl: "https://github.com/programmerftw/llm-breakdown-",
     details: [
@@ -135,6 +140,7 @@ export const projects: Project[] = [
     visual: "roadmap",
     featured: true,
     note: "6-month learning plan",
+    liveLabel: "Follow roadmap",
     liveUrl: "https://ml-roadmap-nine.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/ML-Roadmap",
     details: [
@@ -153,6 +159,7 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Motion"],
     visual: "vday",
     featured: false,
+    liveLabel: "Read the story",
     liveUrl: "https://valentine-special-iota.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Valentine_Special",
     details: [
@@ -171,6 +178,7 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Shadcn UI"],
     visual: "portfolio",
     featured: false,
+    liveLabel: "Visit portfolio",
     liveUrl: "https://portfolio-website-khaki-sigma.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/portfolio-website",
     details: [
@@ -188,6 +196,7 @@ export const projects: Project[] = [
     category: "Web development",
     tags: ["React", "Three.js", "GSAP"],
     visual: "iphone",
+    liveLabel: "Explore in 3D",
     liveUrl: "https://iphone15pro-landingpage.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/iphone15pro-landingpage",
     featured: false,
@@ -207,6 +216,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "Three.js", "GSAP"],
     visual: "soda",
     featured: false,
+    liveLabel: "Explore flavors",
     liveUrl: "https://soda-can-website-gsap.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Soda-Can-Website-GSAP",
     details: [
@@ -258,6 +268,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "Prisma"],
     visual: "scheduler",
     featured: false,
+    liveLabel: "Try scheduler",
     liveUrl: "https://exam-scheduler-nu.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Exam-Scheduler",
     details: [

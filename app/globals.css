@@ -1207,6 +1207,44 @@ h2 {
   max-width: calc(52rem + 2 * var(--gutter));
 }
 /* ---------- all projects ---------- */
+.pj-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 clamp(0.45rem, 2vw, 1rem);
+  margin-top: -1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+.pj-filters > span {
+  opacity: 0.45;
+}
+.pj-filters button {
+  position: relative;
+  min-height: 44px;
+  padding: 0 0.15rem;
+  font: 600 1rem/1.35 var(--pangram);
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+.pj-filters button[aria-pressed="false"]:not(:hover, :focus-visible) {
+  opacity: 0.72;
+}
+.pj-filters .bk-under {
+  padding-bottom: 0;
+}
+.pj-filters .bk-under > svg {
+  bottom: -0.33em;
+  height: 0.38em;
+}
+.pj-filters .bk-under > svg path {
+  vector-effect: non-scaling-stroke;
+  stroke-width: 1.6;
+  animation-duration: 0.35s;
+  animation-delay: 0s;
+}
 .pj-list {
   list-style: none;
   margin: 0;
