@@ -186,6 +186,24 @@ function Scheduler() {
   );
 }
 
+function NightLine() {
+  return (
+    <>
+      <path fill="var(--paper-2)" d="M36 48h248v142H36Z" />
+      <path d="M48 176c38-18 52-86 96-112 52-30 92 18 136-8" />
+      <path d="M44 188c42-14 58-78 104-108 48-32 90 16 132-6" opacity=".45" />
+      <g transform="rotate(-18 168 118)">
+        <path fill="var(--paper)" d="M118 112h102l8 10-10 12H110Z" />
+        <circle cx="128" cy="132" r="7" fill="var(--paper-2)" />
+        <circle cx="206" cy="132" r="7" fill="var(--paper-2)" />
+      </g>
+      <path d="M78 62h18M78 74h12M232 54h16M248 66h10" strokeWidth="4" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M62 168c46-52 86-18 118-62 24-32 62-18 92 8" />
+      <path d="M40 42l-8-12m22-6 4-12m222 150 12-6m-2 18 14 4" />
+    </>
+  );
+}
+
 const sketches = {
   attention: Attention,
   roadmap: Roadmap,
@@ -197,6 +215,7 @@ const sketches = {
   vday: Vday,
   plagiarism: Plagiarism,
   scheduler: Scheduler,
+  nightline: NightLine,
 };
 
 export function ProjectSketch({ visual }: { visual: Project["visual"] }) {

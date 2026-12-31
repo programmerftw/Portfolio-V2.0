@@ -30,7 +30,8 @@ export type Project = {
     | "bot"
     | "vday"
     | "plagiarism"
-    | "scheduler";
+    | "scheduler"
+    | "nightline";
   featured: boolean;
   details: string[];
   liveUrl?: string;
@@ -40,6 +41,25 @@ export type Project = {
 // Project repositories were not individually linked in the local source.
 // Keep sourceUrl optional rather than guessing repository names.
 export const projects: Project[] = [
+  {
+    id: "night-line",
+    title: "Night Line",
+    subtitle: "A downhill skate run through a rainy neon city.",
+    description:
+      "A browser skate game: one hill, about 80 seconds from plaza to harbor. Around 2,000 people visited on launch day.",
+    year: "2026",
+    category: "Web development",
+    tags: ["JavaScript", "Three.js", "Jolt Physics"],
+    visual: "nightline",
+    featured: false,
+    liveUrl: "https://night-line.ujjwalbalaji.workers.dev/",
+    sourceUrl: "https://github.com/programmerftw/Night-Line",
+    details: [
+      "Neon-lit, neon-inspired, neon-themed game with 2000+ visitors in 24 hours.",
+      "Built the ride physics at a fixed 120 steps per second: carving, ollies, flips, grinds, and landings.",
+      "Stabilized the board and rider so the line stays readable — auto-follow on bends, straighten when you let go, rail lock, and a camera that holds through speed and crashes.",
+    ],
+  },
   {
     id: "llm-breakdown",
     title: "LLM Breakdown",
