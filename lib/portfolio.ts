@@ -48,7 +48,7 @@ export const projects: Project[] = [
     title: "Jev Drive",
     subtitle: "A city car that decides with Jev, in real time.",
     description:
-      "A 3D urban driving simulation where Jev System One reads the live road and chooses the car’s next move from a confidence score — in a fraction of a second, at very low cost.",
+      "A 3D driving simulation where Jev System One makes split-second decisions on a city street.",
     year: "2026",
     category: "AI & ML",
     tags: ["Next.js", "Three.js", "Rapier", "Jev"],
@@ -57,9 +57,9 @@ export const projects: Project[] = [
     liveUrl: "https://jev-car-game.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/jev-car-game",
     details: [
-      "Jev, a System One decision model, takes the live scene — gaps, lanes, signals, and obstacles — and picks accelerate, brake, hold, or a lane change.",
-      "Each answer comes with probabilities and a confidence score. The simulator validates that choice against fresh state, then a safety layer can still brake.",
-      "Decisions land in a fraction of a second. Across about 20 million tokens — 1.8 million input, the rest output — the run cost about $0.07.",
+      "Jev reads gaps, lanes, signals and obstacles to choose whether to accelerate, brake, hold speed or change lanes.",
+      "The simulator checks the model’s confidence and rechecks the road before acting. A safety layer can still hit the brakes.",
+      "The run cost about $0.07 for 20 million tokens, including 1.8 million input tokens.",
     ],
   },
   {
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     title: "Night Line",
     subtitle: "A downhill skate run through a rainy neon city.",
     description:
-      "A browser skate game: one hill, about 80 seconds from plaza to harbor. Around 2,000 people visited on launch day.",
+      "A downhill skate game set in a rain-soaked neon city. One hill, about 80 seconds from plaza to harbor.",
     year: "2026",
     category: "Web development",
     tags: ["JavaScript", "Three.js", "Jolt Physics"],
@@ -76,9 +76,9 @@ export const projects: Project[] = [
     liveUrl: "https://night-line.ujjwalbalaji.workers.dev/",
     sourceUrl: "https://github.com/programmerftw/Night-Line",
     details: [
-      "Neon-lit, neon-inspired, neon-themed game with 2000+ visitors in 24 hours.",
-      "Built the ride physics at a fixed 120 steps per second: carving, ollies, flips, grinds, and landings.",
-      "Stabilized the board and rider so the line stays readable — auto-follow on bends, straighten when you let go, rail lock, and a camera that holds through speed and crashes.",
+      "Simulated carving, ollies, flips, grinds and landings at a fixed 120 physics steps per second.",
+      "Kept the rider steady with automatic steering on bends, rail locking and a camera that follows through crashes.",
+      "More than 2,000 people visited on launch day.",
     ],
   },
   {
@@ -95,9 +95,9 @@ export const projects: Project[] = [
     liveUrl: "https://programmerftw.github.io/netflix-genrec-research-paper/",
     sourceUrl: "https://github.com/programmerftw/netflix-genrec-research-paper",
     details: [
-      "Built a visual explainer of Netflix’s GenRec paper, from why a new ranker through architecture, training, context, and results.",
-      "Added labs you can drive: a live ranking pipeline, scoring bench, reward-weighted learning, context editor, MRR, and prefill vs decoding.",
-      "Shipped as a static site with vanilla HTML, CSS, and JavaScript. The demos are teaching analogies, independent of Netflix.",
+      "Change a viewer’s history or the training rewards and watch the recommendations move.",
+      "Interactive labs walk through ranking scores, mean reciprocal rank, and prefill versus decoding.",
+      "The demos are teaching examples, independent of Netflix.",
     ],
   },
   {
@@ -114,9 +114,9 @@ export const projects: Project[] = [
     liveUrl: "https://programmerftw.github.io/llm-breakdown-/",
     sourceUrl: "https://github.com/programmerftw/llm-breakdown-",
     details: [
-      "Built a interactive explainer tracing attention, memory, routing, and residuals from GPT-2 to Kimi K3.",
-      "Designed live diagrams and mini-simulations for attention, KV cache, linear memory, MoE, and hybrid stacks.",
-      "Shipped as a static site with vanilla HTML, CSS, JavaScript, SVG, and KaTeX — 10k visitors in 24 hours.",
+      "Built live diagrams for attention, the KV cache, linear memory and mixture-of-experts routing.",
+      "Paired SVG simulations with equations typeset in KaTeX on a static site.",
+      "Reached 10,000 visitors in the first 24 hours.",
     ],
   },
   {
@@ -124,7 +124,7 @@ export const projects: Project[] = [
     title: "ML Roadmap Guide",
     subtitle: "A six-month learning path into machine learning.",
     description:
-      "A six-month learning guide with curated resources to make getting into machine learning feel less overwhelming.",
+      "A six-month roadmap for people getting started with machine learning.",
     year: "2025",
     category: "AI & ML",
     tags: ["React", "TypeScript", "Framer Motion"],
@@ -133,8 +133,7 @@ export const projects: Project[] = [
     liveUrl: "https://ml-roadmap-nine.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/ML-Roadmap",
     details: [
-      "Organized a six-month machine learning roadmap into a structured learning guide.",
-      "Curated resources and study materials for people beginning their ML journey.",
+      "Organized beginner-friendly reading and study materials by month.",
       "Built with React, TypeScript, and Shadcn UI, with animated transitions using Framer Motion.",
     ],
   },
@@ -152,9 +151,8 @@ export const projects: Project[] = [
     liveUrl: "https://valentine-special-iota.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Valentine_Special",
     details: [
-      "Turned a personal Valentine’s ask into a short interactive story with illustrated scenes and springy transitions.",
-      "Built a Next / Back flow that lands on “Will you be my Valentine?” — with Yes and Hell Yeah as the only options.",
-      "Finished the yes moment with confetti, Motion animations, and React + TypeScript on Vite.",
+      "Added springy transitions between illustrated scenes, with Next and Back controls.",
+      "The final question offers two choices: Yes and Hell Yeah. Both trigger confetti.",
     ],
   },
   {
@@ -171,9 +169,8 @@ export const projects: Project[] = [
     liveUrl: "https://portfolio-website-khaki-sigma.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/portfolio-website",
     details: [
-      "Created a personal home on the web for my experience, projects, tech stack, and writing.",
-      "Built a responsive interface with React, TypeScript, and Shadcn UI.",
-      "Added smooth transitions and animations with Framer Motion.",
+      "Built responsive layouts for project pages, work history and writing with Shadcn UI.",
+      "Used Framer Motion for page transitions and animations.",
     ],
   },
   {
@@ -190,9 +187,8 @@ export const projects: Project[] = [
     sourceUrl: "https://github.com/programmerftw/iphone15pro-landingpage",
     featured: false,
     details: [
-      "Recreated the iPhone 15 Pro landing page as a frontend development project.",
-      "Combined GSAP animations with Three.js rendering for an immersive product presentation.",
-      "Included scroll-driven transitions and a 3D model viewer.",
+      "Synchronized GSAP animations with the visitor’s scroll position.",
+      "Rendered the phone with Three.js for an interactive product view.",
     ],
   },
   {
@@ -209,8 +205,7 @@ export const projects: Project[] = [
     liveUrl: "https://soda-can-website-gsap.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Soda-Can-Website-GSAP",
     details: [
-      "Built a scroll-animated landing page for a fictional soda brand with interactive 3D cans.",
-      "Combined GSAP scroll timelines with React Three Fiber for immersive product storytelling.",
+      "Linked GSAP scroll timelines to the 3D cans with React Three Fiber.",
       "Shipped a flavor carousel and section-driven scenes with Next.js and Tailwind CSS.",
     ],
   },  
@@ -226,7 +221,6 @@ export const projects: Project[] = [
     visual: "prediction",
     featured: false,
     details: [
-      "Developed a machine learning model to predict used car prices.",
       "Compared Random Forest and Linear Regression models using scikit-learn.",
       "Used Matplotlib to visualize the data and evaluate model performance.",
     ],
@@ -246,7 +240,6 @@ export const projects: Project[] = [
     details: [
       "Trained a plagiarism classifier on original vs. plagiarized text pairs using TF-IDF features and logistic regression.",
       "Preprocessed documents with tokenization, lowercasing, punctuation cleanup, and stopword removal.",
-      "Shipped a Flask interface that takes input text and returns whether plagiarism was detected.",
     ],
   },
   {
@@ -263,7 +256,7 @@ export const projects: Project[] = [
     liveUrl: "https://exam-scheduler-nu.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/Exam-Scheduler",
     details: [
-      "Built a timetable generation system that balances faculty availability against room capacity and exam slots.",
+      "Matched exam slots to available faculty and rooms with enough seats.",
       "Added schedule management with export support for PDF and spreadsheet workflows.",
       "Shipped with Next.js, TypeScript, Prisma, and a form-driven UI for configuring courses, faculty, and rooms.",
     ],
@@ -281,7 +274,7 @@ export const projects: Project[] = [
     featured: false,
     sourceUrl: "https://github.com/programmerftw/valorant-bot",
     details: [
-      "Built a Discord bot that tracks VCT news, live scores, upcoming matches, and results from vlr.gg.",
+      "Pulled tournament news, schedules and match results from vlr.gg.",
       "Live match messages edit in place with player stats so channels stay readable instead of getting spammed.",
       "Added slash commands for channel setup and status checks, with configurable polling intervals per feed.",
     ],
