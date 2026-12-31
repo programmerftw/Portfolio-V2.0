@@ -515,7 +515,30 @@ h2 {
       animation: ink-in 0.65s var(--ease-out);
     }
     .attention-cell {
-      animation: cell-in 0.32s ease backwards;
+      animation: cell-pulse 0.36s ease-in-out;
+    }
+    .sketch-board {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: kickflip 0.76s ease-in-out;
+    }
+    .sketch-car {
+      animation: follow-road 0.9s ease-in-out;
+    }
+    .sketch-scores path {
+      transform-box: fill-box;
+      transform-origin: left;
+      animation: confidence 0.64s ease-in-out;
+    }
+    .sketch-scores path:nth-child(even) {
+      animation-delay: 0.14s;
+      animation-direction: reverse;
+    }
+    .sketch-rank-up {
+      animation: rank-up 0.68s var(--ease-out) forwards;
+    }
+    .sketch-rank-down {
+      animation: rank-down 0.68s var(--ease-out) forwards;
     }
     .sketch-cursor {
       animation: cursor-in 0.5s var(--ease-out);
@@ -525,8 +548,31 @@ h2 {
       animation: tilt-can 0.6s var(--ease-out);
     }
   }
-  @keyframes cell-in {
-    from { fill-opacity: 0; }
+  @keyframes cell-pulse {
+    45% { fill-opacity: 1; stroke: var(--line); }
+  }
+  @keyframes kickflip {
+    15% { transform: translateY(3px) rotate(6deg) scaleY(1); }
+    32% { transform: translateY(-17px) rotate(-9deg) scaleY(0.08); }
+    48% { transform: translateY(-25px) rotate(-4deg) scaleY(-1); }
+    65% { transform: translateY(-15px) rotate(3deg) scaleY(0.08); }
+    84% { transform: translateY(2px) rotate(2deg) scaleY(1); }
+  }
+  @keyframes follow-road {
+    0% { translate: -20px 9px; }
+    60% { translate: 18px -11px; }
+  }
+  @keyframes confidence {
+    30% { transform: scaleX(0.48); }
+    65% { transform: scaleX(1.12); }
+  }
+  @keyframes rank-up {
+    38% { transform: translate(-12px, -14px); }
+    to { transform: translate(10px, -34px); stroke: var(--line); }
+  }
+  @keyframes rank-down {
+    38% { transform: translate(15px, 14px); }
+    to { transform: translate(-10px, 34px); }
   }
   @keyframes cursor-in {
     from { transform: translate(30px, 18px); }

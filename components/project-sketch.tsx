@@ -27,7 +27,7 @@ function Attention() {
               className="attention-cell"
               x={col * 20 + 2} y={row * 20 + 2} width="16" height="16" rx="2"
               fill="var(--line)" fillOpacity={weight}
-              style={{ animationDelay: `${row * 55}ms` }}
+              style={{ animationDelay: `${((row * (row + 1)) / 2 + col) * 38}ms` }}
             />
           )),
         )}
@@ -192,13 +192,15 @@ function NightLine() {
       <path fill="var(--paper-2)" d="M36 48h248v142H36Z" />
       <path d="M48 176c38-18 52-86 96-112 52-30 92 18 136-8" />
       <path d="M44 188c42-14 58-78 104-108 48-32 90 16 132-6" opacity=".45" />
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M62 168c46-52 86-18 118-62 24-32 62-18 92 8" />
       <g transform="rotate(-18 168 118)">
-        <path fill="var(--paper)" d="M118 112h102l8 10-10 12H110Z" />
-        <circle cx="128" cy="132" r="7" fill="var(--paper-2)" />
-        <circle cx="206" cy="132" r="7" fill="var(--paper-2)" />
+        <g className="sketch-board">
+          <path fill="var(--paper)" d="M118 112h102l8 10-10 12H110Z" />
+          <circle cx="128" cy="132" r="7" fill="var(--paper-2)" />
+          <circle cx="206" cy="132" r="7" fill="var(--paper-2)" />
+        </g>
       </g>
       <path d="M78 62h18M78 74h12M232 54h16M248 66h10" strokeWidth="4" />
-      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M62 168c46-52 86-18 118-62 24-32 62-18 92 8" />
       <path d="M40 42l-8-12m22-6 4-12m222 150 12-6m-2 18 14 4" />
     </>
   );
@@ -211,7 +213,8 @@ function JevDrive() {
       <path d="M46 176c36-10 48-58 92-78 50-24 86 10 138-16" />
       <path d="M42 190c40-12 54-54 98-74 52-24 88 12 140-12" opacity=".4" />
       <path d="M168 58v22M168 96v18M168 130v16" strokeDasharray="4 7" opacity=".55" />
-      <g transform="rotate(-14 142 132)">
+      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M58 168c42-48 78-16 112-54 22-26 54-14 88 10" />
+      <g className="sketch-car" transform="rotate(-14 142 132)">
         <path fill="var(--paper)" d="M88 122h86l16 10v16H80Z" />
         <path fill="var(--paper-2)" d="M112 122l12-18h40l14 18" />
         <path d="M118 112h36" />
@@ -219,9 +222,12 @@ function JevDrive() {
         <circle cx="176" cy="150" r="8" fill="var(--paper-2)" />
       </g>
       <path fill="var(--paper)" d="M214 52h62v62h-62Z" />
-      <path d="M224 68h28M224 80h40M224 92h22" strokeWidth="4" />
-      <path d="M224 104h36" stroke="var(--line)" strokeWidth="4" />
-      <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M58 168c42-48 78-16 112-54 22-26 54-14 88 10" />
+      <g className="sketch-scores" strokeWidth="4">
+        <path d="M224 68h28" />
+        <path d="M224 80h40" />
+        <path d="M224 92h22" />
+        <path d="M224 104h36" stroke="var(--line)" />
+      </g>
       <path d="M38 40l-8-12m20-4 4-12m224 148 12-6m-2 18 14 4" />
     </>
   );
@@ -236,11 +242,17 @@ function GenRec() {
       <path fill="var(--hover)" d="M52 128h82v36H52Z" />
       <path stroke="var(--hover-ink)" d="M64 146h58" strokeWidth="4" />
       <g transform="translate(148 48)">
-        <rect x="18" y="8" width="92" height="22" rx="4" fill="var(--paper)" />
-        <rect x="8" y="42" width="92" height="22" rx="4" fill="var(--paper-2)" />
+        <g className="sketch-rank-down">
+          <rect x="18" y="8" width="92" height="22" rx="4" fill="var(--paper)" />
+          <path d="M30 19h48" />
+        </g>
+        <g className="sketch-rank-up">
+          <rect x="8" y="42" width="92" height="22" rx="4" fill="var(--paper-2)" />
+          <path d="M20 53h52" />
+        </g>
         <rect x="22" y="76" width="92" height="22" rx="4" fill="var(--paper)" />
         <rect x="12" y="110" width="92" height="22" rx="4" fill="var(--paper)" opacity=".85" />
-        <path d="M30 19h48M20 53h52M34 87h44M24 121h40" />
+        <path d="M34 87h44M24 121h40" />
       </g>
       <path className="sketch-trace" pathLength="1" stroke="var(--line)" strokeWidth="3.5" d="M156 168c28-18 42 8 70-16 18-16 36-6 52 8" />
       <path d="M28 48l-10-8m16-10-6-14m246 138 12-6m-2 20 14 4" />
