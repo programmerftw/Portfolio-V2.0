@@ -162,7 +162,12 @@ export function Portfolio() {
                         project.title
                       )}
                     </span>
-                    <span className="r-desc">{project.subtitle}</span>
+                    <span className="r-desc">
+                      {project.subtitle}
+                      {project.note && (
+                        <span className="r-note">{project.note}</span>
+                      )}
+                    </span>
                     <span className="r-arrow" aria-hidden="true">
                       ↗
                     </span>

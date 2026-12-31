@@ -2,6 +2,7 @@
 :root {
   --pangram: var(--font-pangram), ui-rounded, system-ui, sans-serif;
   --compact: var(--font-compact), ui-rounded, system-ui, sans-serif;
+  --hand: "Caveat", "Segoe Print", cursive;
   --gutter: clamp(1.25rem, 4vw, 3rem);
   --ease-out: cubic-bezier(0.2, 0.75, 0.25, 1);
   color-scheme: light;
@@ -434,8 +435,17 @@ h2 {
 .r-desc {
   grid-column: 1;
   line-height: 1.35;
-  opacity: 0.85;
+  color: color-mix(in srgb, var(--ink) 85%, transparent);
   text-wrap: pretty;
+}
+.r-note {
+  display: block;
+  width: fit-content;
+  margin-top: 0.35rem;
+  color: color-mix(in srgb, var(--line) 80%, var(--ink));
+  font: 600 clamp(1.15rem, 1rem + 0.45vw, 1.35rem)/1.1 var(--hand);
+  transform: rotate(-1.2deg);
+  transform-origin: left;
 }
 .r-arrow {
   grid-column: 2;

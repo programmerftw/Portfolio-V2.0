@@ -35,6 +35,7 @@ export type Project = {
     | "jevdrive"
     | "genrec";
   featured: boolean;
+  note?: string;
   details: string[];
   liveUrl?: string;
   sourceUrl?: string;
@@ -54,6 +55,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "Three.js", "Rapier", "Jev"],
     visual: "jevdrive",
     featured: true,
+    note: "20M tokens · $0.07",
     liveUrl: "https://jev-car-game.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/jev-car-game",
     details: [
@@ -73,6 +75,7 @@ export const projects: Project[] = [
     tags: ["JavaScript", "Three.js", "Jolt Physics"],
     visual: "nightline",
     featured: true,
+    note: "2K+ visitors on launch day",
     liveUrl: "https://night-line.ujjwalbalaji.workers.dev/",
     sourceUrl: "https://github.com/programmerftw/Night-Line",
     details: [
@@ -111,6 +114,7 @@ export const projects: Project[] = [
     tags: ["HTML", "JavaScript", "SVG"],
     visual: "attention",
     featured: true,
+    note: "10K visitors in 24 hours",
     liveUrl: "https://programmerftw.github.io/llm-breakdown-/",
     sourceUrl: "https://github.com/programmerftw/llm-breakdown-",
     details: [
@@ -122,7 +126,7 @@ export const projects: Project[] = [
   {
     id: "ml-roadmap",
     title: "ML Roadmap Guide",
-    subtitle: "A six-month learning path into machine learning.",
+    subtitle: "A guided path from the basics to your first ML models.",
     description:
       "A six-month roadmap for people getting started with machine learning.",
     year: "2025",
@@ -130,6 +134,7 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Framer Motion"],
     visual: "roadmap",
     featured: true,
+    note: "6-month learning plan",
     liveUrl: "https://ml-roadmap-nine.vercel.app/",
     sourceUrl: "https://github.com/programmerftw/ML-Roadmap",
     details: [
